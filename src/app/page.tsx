@@ -27,9 +27,7 @@ import {
   Globe,
   Instagram,
   Facebook,
-  ExternalLink,
   TrendingUp,
-  Users,
   DollarSign,
   Sparkles,
   Heart,
@@ -42,7 +40,6 @@ import {
   Eye,
   Palette,
   FileText,
-  ShoppingBag,
 } from 'lucide-react'
 
 /* ────────────────────────────────────────────

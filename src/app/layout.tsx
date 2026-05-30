@@ -14,24 +14,29 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Z.ai Code Scaffold - AI-Powered Development",
-  description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai. Built with TypeScript, Tailwind CSS, and shadcn/ui.",
-  keywords: ["Z.ai", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
-  authors: [{ name: "Z.ai Team" }],
-  icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
-  },
+  title: "Burke Williams — Multi-Faceted Analysis Dashboard",
+  description:
+    "Comprehensive analysis of Burke Williams Day Spa — website content extraction, competitor landscape research, customer review aggregation, and strategic insights.",
+  keywords: [
+    "Burke Williams",
+    "Day Spa",
+    "Analysis",
+    "Competitor Research",
+    "Customer Reviews",
+    "Wellness Industry",
+  ],
+  authors: [{ name: "Burke Williams Analysis Team" }],
   openGraph: {
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
-    url: "https://chat.z.ai",
-    siteName: "Z.ai",
+    title: "Burke Williams — Multi-Faceted Analysis",
+    description:
+      "Comprehensive analysis of California's premier day spa — content, competitors, reviews, and insights.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
+    title: "Burke Williams — Multi-Faceted Analysis",
+    description:
+      "Comprehensive analysis of California's premier day spa — content, competitors, reviews, and insights.",
   },
 };
 
